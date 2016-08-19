@@ -1,0 +1,31 @@
+#### Version 1.0.7
+
+- Better error handling on route not found
+
+#### Version 1.0.6
+
+- Added two new API: `this.props.actions._addRouteListener` and `this.props.actions._removeRouteListener`
+
+#### Version 1.0.5
+
+- Minor bug fix for Android's back press
+
+#### Version 1.0.4
+
+- Minor bug fix for status bar rendering
+
+#### Version 1.0.3
+
+- Added `this.props.router.statusBarSize` for accessing status bar size
+
+#### Version 1.0.2
+
+- Modified `this.props.actions._navigate` API, pass an object as the second parameter instead of boolean
+
+#### Version 1.0.1
+
+- Added `mergeProps` function for importing
+
+#### Version 1.0.0
+
+- Initial release
