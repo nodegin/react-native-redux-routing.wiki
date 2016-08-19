@@ -1,3 +1,7 @@
+#### Version 1.0.8
+
+- Improved page transition
+
 #### Version 1.0.7
 
 - Better error handling on route not found
