@@ -1,3 +1,8 @@
+#### Version 1.0.9
+
+- Fixed bug in page transition
+- Added `this.props.router.appBarSize` for accessing app bar size
+
 #### Version 1.0.8
 
 - Improved page transition
