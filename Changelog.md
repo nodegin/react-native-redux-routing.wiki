@@ -1,3 +1,7 @@
+#### Version 1.1.1
+
+- Fixed a bug in app bar menu icon
+
 #### Version 1.1.0
 
 - Added `replace` option for `this.props.actions._navigate` API
@@ -7,7 +11,7 @@
 
 #### Version 1.0.9
 
-- Fixed bug in page transition
+- Fixed a bug in page transition
 - Added `this.props.router.appBarSize` for accessing app bar size
 
 #### Version 1.0.8
