@@ -1,3 +1,10 @@
+#### Version 1.1.0
+
+- Added `replace` option for `this.props.actions._navigate` API
+- Pop route now supports SceneConfig, you can pop with your own animation
+- **Renamed dispatchable actions**
+- Added `this.props.router.transitioning` for checking if the page is transitioning
+
 #### Version 1.0.9
 
 - Fixed bug in page transition
