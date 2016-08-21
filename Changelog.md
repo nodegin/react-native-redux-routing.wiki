@@ -1,3 +1,8 @@
+#### Version 1.1.2
+
+- Fixed a bug of status bar in Android
+- Fixed a bug of page transition
+
 #### Version 1.1.1
 
 - Fixed a bug in app bar menu icon
