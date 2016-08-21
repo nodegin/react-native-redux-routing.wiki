@@ -1,3 +1,7 @@
+#### Version 1.1.3
+
+- Fixed a bug when triggering `focus` and `blur` event
+
 #### Version 1.1.2
 
 - Fixed a bug of status bar in Android
