@@ -1,3 +1,7 @@
+#### Version 1.1.4
+
+- Fixed a bug when triggering registered `blur` function
+
 #### Version 1.1.3
 
 - Fixed a bug when triggering `focus` and `blur` event
