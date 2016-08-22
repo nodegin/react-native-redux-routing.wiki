@@ -1,4 +1,4 @@
-#### Version 1.1.4
+#### Version 1.1.5
 
 - Fixed a bug of `mergeProps` function
 
