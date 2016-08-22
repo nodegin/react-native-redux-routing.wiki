@@ -1,6 +1,10 @@
 #### Version 1.1.4
 
-- Fixed a bug when triggering registered `blur` function
+- Fixed a bug of `mergeProps` function
+
+#### Version 1.1.4
+
+- Fixed a bug when triggering registered `blur` functions
 
 #### Version 1.1.3
 
