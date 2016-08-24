@@ -1,5 +1,9 @@
 #### Version 1.1.5
 
+- Fixed a bug that causing registered `focus` and `blur` function triggers multiple times
+
+#### Version 1.1.5
+
 - Fixed a bug of `mergeProps` function
 
 #### Version 1.1.4
