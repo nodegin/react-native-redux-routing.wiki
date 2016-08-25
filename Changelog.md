@@ -1,3 +1,7 @@
+#### Version 1.2.0
+
+- Introducing new `unload` event, you can prompt user for confirmation when leaving scene
+
 #### Version 1.1.9
 
 - Performance optimization
