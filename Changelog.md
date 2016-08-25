@@ -1,4 +1,8 @@
-#### Version 1.1.5
+#### Version 1.1.7
+
+- Fixed a bug when setting nav title
+
+#### Version 1.1.6
 
 - Fixed a bug that causing registered `focus` and `blur` function triggers multiple times
 
