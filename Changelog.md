@@ -1,3 +1,11 @@
+#### Version 1.1.9
+
+- Performance optimization
+
+#### Version 1.1.8
+
+- Added `data` option for `this.props.actions._navigate` API and `this.props.router.data` for accessing scene data
+
 #### Version 1.1.7
 
 - Fixed a bug when setting nav title
