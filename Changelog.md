@@ -1,5 +1,9 @@
 #### Version 1.2.0
 
+- `this.props.actions._setNavAction` now accept `null` as argument for reset
+
+#### Version 1.2.0
+
 - Introducing new `unload` event, you can prompt user for confirmation when leaving scene
 
 #### Version 1.1.9
