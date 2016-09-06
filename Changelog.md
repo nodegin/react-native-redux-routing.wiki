@@ -1,4 +1,4 @@
-#### Version 1.2.0
+#### Version 1.2.1
 
 - `this.props.actions._setNavAction` now accept `null` as argument for reset
 
