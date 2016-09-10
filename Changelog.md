@@ -1,3 +1,11 @@
+#### Version 1.2.3
+
+- Fix layout error on status bar
+
+#### Version 1.2.2
+
+- Added `statusBarSize` config item, the router will no longer calculates the height of the status bar for you
+
 #### Version 1.2.1
 
 - `this.props.actions._setNavAction` now accept `null` as argument for reset
