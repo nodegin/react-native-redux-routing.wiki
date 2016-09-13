@@ -1,3 +1,7 @@
+#### Version 1.2.4
+
+- Added `transparentStatusBar` config item
+
 #### Version 1.2.3
 
 - Fix layout error on status bar
