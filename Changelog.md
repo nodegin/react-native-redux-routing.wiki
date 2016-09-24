@@ -1,3 +1,8 @@
+#### Version 1.2.7
+
+- Try to fix a bug with StatusBar
+- Follow up: [issue #6700](https://github.com/facebook/react-native/issues/6700)
+
 #### Version 1.2.6
 
 - Update peer dependencies
