@@ -1,3 +1,11 @@
+#### Version 1.2.6
+
+- Update peer dependencies
+
+#### Version 1.2.5
+
+- Fixed status bar size
+
 #### Version 1.2.4
 
 - Added `transparentStatusBar` config item
